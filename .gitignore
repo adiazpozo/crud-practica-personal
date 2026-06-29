@@ -1,0 +1,9 @@
+# Respaldos y experimentos
+archivosAntiguos/
+
+# Configuración local de VS Code
+.vscode/
+
+# Archivos del sistema Windows
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.R.U.D</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Ceiba: Artistas tabasqueños.</h1>
+
+
+<section>
+
+    <button id="btnNuevaBanda">Nueva banda</button>
+
+</section>
+
+
+<form>
+    <label for="nombre">Nombre: </label>
+    <input id="nombre" type="text" name="nombre">
+
+    <label for="municipio">Municipio: </label>
+
+    <select id="municipio" name="municipio">
+        <option value=""> Seleccione un municipio... </option>
+
+        <option value="CENTRO"> Centro </option>
+
+        <option value="CARDENAS"> Cardenas </option>
+    </select>
+
+    <label for="fechaInicio">Fecha de inicio: </label>
+    <input id="fechaInicio" type="date" name="fechaInicio">
+
+    <fieldset>
+        <legend>Estado actual:</legend>
+
+        <input type="radio" id="activa" name="estado" value="ACTIVA">
+        <label for="activa">Activa</label>
+
+        <input type="radio" id="pausada" name="estado" value="PAUSADA">
+        <label for="pausada">Pausada</label>
+
+        <input type="radio" id="disuelta" name="estado" value="DISUELTA">
+        <label for="disuelta">Disuelta</label>
+
+    </fieldset>
+
+    <label for="descripcion">Descripción</label>
+    <textarea name="descripcion" id="descripcion"></textarea>
+
+
+    <button type="button" id="btnGuardar">Guardar</button>
+
+    <button type="reset">Reiniciar</button>
+
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Municipio</th>
+            <th>Fecha</th>
+            <th>Descripción</th>
+        </tr>
+    </thead>
+
+    <tbody id="tablaBandas">
+        
+    </tbody>
+
+</table>
+
+
+    
+
+    
+    <script type="module" src="./js/app.js"> </script>
+</body>
+</html>
